@@ -1,17 +1,23 @@
-#Addition functionality
-def addition(x, y):
-    return x + y
+"""Arithmetic operations for the calculator."""
 
-#Subtraction functionality 
-def subtraction(x, y):
-    return x-y
 
-#Multiplication functionality
-def multiplication(x, y):
-    return x*y
+def addition(a, b):
+    """Return the sum of two numbers."""
+    return a + b
 
-#Division functionality 
-def division(x, y):
-    if y==0:
-        return "Math Error"
-    return x/y
+
+def subtraction(a, b):
+    """Return the difference between two numbers."""
+    return a - b
+
+
+def multiplication(a, b):
+    """Return the product of two numbers."""
+    return a * b
+
+
+def division(a, b):
+    """Return the quotient of two numbers."""
+    if b == 0:
+        return "Cannot divide by zero"
+    return a / b
